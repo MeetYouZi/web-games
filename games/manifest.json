@@ -1,0 +1,22 @@
+[
+  {
+    "id": "neko-chaya",
+    "name": "猫团茶屋",
+    "kind": "local",
+    "description": "滑动合并猫团，给客人端上五道茶点。",
+    "category": "数字合并",
+    "order": 1,
+    "entry": "games/neko-chaya/index.html",
+    "cover": "games/neko-chaya/cover.jpg"
+  },
+  {
+    "id": "flower-creek",
+    "name": "花溪小岛",
+    "kind": "external",
+    "description": "转动水渠，把清泉引到每一朵花。",
+    "category": "水路解谜",
+    "order": 2,
+    "entry": "https://meetyouzi.github.io/flower-creek/",
+    "cover": "games/flower-creek/cover.jpg"
+  }
+]
