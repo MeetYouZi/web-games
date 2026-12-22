@@ -1,5 +1,15 @@
 [
   {
+    "id": "aurora-post",
+    "name": "极光邮局",
+    "kind": "local",
+    "description": "收齐三封星信，滑向红色邮筒。",
+    "category": "冰面滑行",
+    "order": 0,
+    "entry": "games/aurora-post/index.html",
+    "cover": "games/aurora-post/cover.jpg"
+  },
+  {
     "id": "neko-chaya",
     "name": "猫团茶屋",
     "kind": "local",
