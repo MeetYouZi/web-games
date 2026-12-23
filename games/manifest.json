@@ -1,5 +1,15 @@
 [
   {
+    "id": "chirp-choir",
+    "name": "啾啾乐团",
+    "kind": "local",
+    "description": "让四只同伴站在一起，唱着飞走。",
+    "category": "小鸟分组",
+    "order": -1,
+    "entry": "games/chirp-choir/index.html",
+    "cover": "games/chirp-choir/cover.jpg"
+  },
+  {
     "id": "aurora-post",
     "name": "极光邮局",
     "kind": "local",

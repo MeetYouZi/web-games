@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+  <title>啾啾乐团 · 森林合奏</title>
+  <meta name="theme-color" content="#e5f5ae"/>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='17' r='13' fill='%23ffcf37' stroke='%23744511' stroke-width='2'/%3E%3Cpath fill='%23f46432' d='M14 18l5-3 5 3-5 4z'/%3E%3Ccircle cx='13' cy='14' r='2'/%3E%3Ccircle cx='24' cy='14' r='2'/%3E%3C/svg%3E"/>
+  <script type="module" crossorigin src="./assets/index-CTL8EwXB.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BOPpRyRw.css">
+</head>
+<body>
+  <div id="forest" aria-hidden="true"></div>
+  <div id="motes" aria-hidden="true"></div>
+  <nav aria-label="音乐与帮助">
+    <button class="button" id="choir"><i data-icon="music"></i>我的乐团</button>
+    <button class="button round" id="sound" aria-label="关闭声音"></button>
+    <button class="button round" id="help" aria-label="玩法说明" data-icon="help"></button>
+  </nav>
+  <main>
+    <header>
+      <h1 aria-label="啾啾乐团"><i data-icon="notes"></i><b>啾</b><b>啾</b><b>乐</b><b>团</b><i data-icon="notes"></i></h1>
+      <div id="status">
+        <button id="stage" title="选择关卡"><span id="level"></span><i data-icon="down"></i></button>
+        <span id="count"><i data-icon="music"></i><span id="flocks"></span></span>
+        <span id="steps"><strong id="moves">0 步</strong><small id="target"></small></span>
+      </div>
+    </header>
+    <section id="board" aria-label="栖木，依次点出发和落脚的树枝"></section>
+    <footer>
+      <p id="message" role="status" aria-live="polite"></p>
+      <div id="tools">
+        <button class="button" id="levels" title="选关"><i data-icon="grid"></i>选关</button>
+        <button class="button" id="undo" title="撤回 (Z)"><i data-icon="undo"></i>撤回</button>
+        <button class="button gold" id="hint" title="提示 (H)"><i data-icon="idea"></i>提示</button>
+        <button class="button" id="restart" title="重来 (R)"><i data-icon="reset"></i>重来</button>
+      </div>
+    </footer>
+  </main>
+  <div id="effects" aria-hidden="true"></div>
+  <dialog aria-labelledby="heading">
+    <button class="button round" aria-label="关闭" id="close" data-icon="cross"></button>
+    <h2 id="heading"></h2><div id="content"></div><div id="actions"></div>
+  </dialog>
+</body>
+</html>
