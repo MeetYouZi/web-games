@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>复古推箱子</title>
+<meta name="claude:search" content="复古推箱子：在一台老式按键手机的绿色液晶屏上玩的推箱子（仓库番，Sokoban）小游戏。共 12 关，可用键盘、手机按键、点按或滑动操作，支持撤销、重做、提示、死局提醒和解法演示。橙红底色，深蓝手机外壳，像素小人。">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=ZCOOL+QingKe+HuangYou&display=swap">
+  <script type="module" crossorigin src="./assets/index-RdBfmcRu.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D1KDNnEJ.css">
+</head><body><main>
+<section class="phone" aria-label="推箱子手机">
+<div class="ear"></div>
+<div class="bezel"><div class="lcd">
+<p><span id="no"></span><span id="cnt"></span></p>
+<canvas id="cv" width="528" height="396" aria-label="游戏画面"></canvas>
+<p id="msg" aria-live="polite"></p>
+<div id="win" hidden><b id="wt"></b><span id="ws"></span><button id="wn"></button></div>
+</div></div>
+<button id="main">撤销</button>
+<div class="pad" id="pad"></div>
+</section>
+<section class="side">
+<h1>推箱子</h1>
+<p>把每个箱子推到菱形目标点上。箱子只能推，不能拉，一次只能推一个。</p>
+<div id="levels"></div>
+<p class="keys"><b>键盘</b>：方向键或 WASD 移动，Z 撤销，Y 重做，R 重来，H 提示，回车下一关。<br><b>触屏</b>：点空地自动走过去，点身边的箱子推一下，也可以滑动。<br><b>三颗星</b>：用最少推数过关，并且没用提示。</p>
+</section>
+</main>
+</body></html>

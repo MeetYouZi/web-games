@@ -1,5 +1,15 @@
 [
   {
+    "id": "sokoban",
+    "name": "推箱子",
+    "kind": "local",
+    "description": "把箱子推到菱形处，闯过 12 关。",
+    "category": "推箱解谜",
+    "order": -3,
+    "entry": "games/sokoban/index.html",
+    "cover": "games/sokoban/cover.jpg"
+  },
+  {
     "id": "deep-gulp",
     "name": "一口吞",
     "kind": "local",
