@@ -1,5 +1,15 @@
 [
   {
+    "id": "deep-gulp",
+    "name": "一口吞",
+    "kind": "local",
+    "description": "让同类碰在一起，召唤鲸鱼吞掉一整列。",
+    "category": "深海合成",
+    "order": -2,
+    "entry": "games/deep-gulp/index.html",
+    "cover": "games/deep-gulp/cover.jpg"
+  },
+  {
     "id": "chirp-choir",
     "name": "啾啾乐团",
     "kind": "local",
