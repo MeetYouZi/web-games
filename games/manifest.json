@@ -3,8 +3,8 @@
     "id": "deep-gulp",
     "name": "一口吞",
     "kind": "local",
-    "description": "让同类碰在一起，召唤鲸鱼吞掉一整列。",
-    "category": "深海合成",
+    "description": "合成大鱼、开宝箱，每天都有新挑战。",
+    "category": "海鲜合成",
     "order": -2,
     "entry": "games/deep-gulp/index.html",
     "cover": "games/deep-gulp/cover.jpg"
